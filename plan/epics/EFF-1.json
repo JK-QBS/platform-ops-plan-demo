@@ -1,0 +1,45 @@
+{
+ "code": "EFF-1",
+ "theme": "Efficiency",
+ "horizon": "Now",
+ "name": "Alert noise",
+ "sub": "Fewer repeat alerts, same definition everywhere",
+ "outcome": "Repeat alerts fall each quarter and outages are counted the same way across products.",
+ "owner": "Taylor Brooks",
+ "status": "In progress",
+ "home": "example-ops-reporting",
+ "v": "extend",
+ "notes": [
+  "Sample note: customer-facing events and repeat alert codes are always counted apart."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "One outage definition",
+   "status": "Built",
+   "evidence": "Definition approved on 20 Nov 2026 (sample).",
+   "stories": []
+  },
+  {
+   "id": "F-02",
+   "title": "Repeat alert report",
+   "status": "Partly",
+   "evidence": "Report runs for one product (sample).",
+   "stories": [
+    {
+     "Story": "Extend the repeat alert report to all products",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 26.4",
+     "Owner": "Taylor Brooks",
+     "Drafter flags": null
+    }
+   ]
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "PI 27.1",
+  "Done for Now (V5)": "Outage and availability use one definition across products."
+ }
+}

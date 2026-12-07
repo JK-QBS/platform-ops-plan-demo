@@ -1,0 +1,232 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Example Platform plan: full breakdown</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#002554);--ink:light-dark(#002554,#fff);--soft:light-dark(#3d4f6b,#c9d3e0);--rule:light-dark(#d9dee5,#1d4370);--ocean:#005B99;--elec:#009DE2;--innov:#047BC1;--green:#8CC63F;--mid:#002554;--steel:#9BA2AA;--panel:light-dark(#f3f6f9,#0a3263)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.45 Montserrat,Arial,Helvetica,sans-serif;overflow-x:clip}
+#nav{position:fixed;inset:0 auto 0 0;width:212px;overflow-y:auto;background:var(--mid);color:#fff;padding:12px 10px 24px;z-index:10;font-size:13px}
+#nav .nt{font-weight:800;font-size:14px;margin-bottom:8px}
+#nav input,#nav button{font:inherit;font-size:12.5px;border-radius:5px;border:1px solid #1d4370;background:#0a3263;color:#fff;padding:4px 8px}
+#nav input{width:100%;margin-bottom:6px}.hzb{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}#nav button{cursor:pointer;padding:3px 7px}#nav button[aria-pressed=true]{background:var(--elec);border-color:var(--elec);color:var(--mid);font-weight:700}
+#nav a{color:#fff;text-decoration:none;display:block}#nav a.n1{padding:5px 6px;margin-top:2px;border-radius:5px;font-weight:600;display:flex;align-items:center;gap:6px}#nav a.n1 i{width:9px;height:9px;border-radius:2px;flex:none}
+#nav a.n1:hover,#nav a.n1.on{background:#0a3263}#nav a.n1.on{box-shadow:inset 3px 0 var(--elec)}
+.chips{display:flex;flex-wrap:wrap;gap:3px;padding:2px 4px 4px 20px}.chips a{font-size:11px;padding:1px 5px;border:1px solid #1d4370;border-radius:4px;color:#c9d3e0}.chips a:hover{background:var(--elec);color:var(--mid)}
+main{margin-left:212px}
+.band{padding:24px max(3vw,14px)}.wrap{max-width:1180px;margin:0 auto}
+.night{background:var(--mid);color:#fff}.night .soft{color:#c9d3e0}.tint{background:var(--panel)}
+h1{font-size:clamp(26px,3.4vw,38px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px;font-weight:800;max-width:22em}
+h2{font-size:clamp(21px,2.4vw,28px);line-height:1.15;margin:0 0 6px;font-weight:700}
+h3{font-size:15px;margin:0 0 4px}.sh{margin:16px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+p{margin:0 0 8px;max-width:86ch}.lede{font-size:15.5px}.soft{color:var(--soft)}.kicker{font-weight:700;color:var(--elec);margin:0 0 4px;font-size:13px}
+a{color:inherit}.know{font-size:13.5px;color:var(--soft)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:10px}.fact b{font-size:26px;font-weight:800;color:var(--elec);margin-right:6px}.fact span{font-size:13px}
+.read{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}.read>div{border-top:4px solid var(--ocean);padding-top:6px;font-size:13px}.read>div:nth-child(2){border-color:var(--innov)}.read>div:nth-child(3){border-color:var(--elec)}.read>div:nth-child(4){border-color:var(--green)}.read b{display:block;font-size:14px}
+.bar{display:flex;height:26px;border-radius:5px;overflow:hidden;margin-top:12px;gap:2px}.bar div{display:flex;align-items:center;padding-left:8px;font-size:12px;font-weight:700;white-space:nowrap}
+.b1{background:var(--green);color:var(--mid)}.b2{background:var(--ocean);color:#fff}.b3{background:transparent;outline:2px solid var(--ink);outline-offset:-2px;color:var(--ink)}.b4{background:repeating-linear-gradient(45deg,var(--steel) 0 2px,transparent 2px 8px);color:var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:12.5px}.key span{display:inline-flex;align-items:center;gap:5px}.key i{display:inline-block;width:14px;height:12px;border-radius:3px}
+.qrow{display:grid;gap:8px;margin-top:6px}
+.qcol{min-width:0}.qhead{background:var(--mid);color:#fff;border-radius:99px;padding:6px 12px;font-weight:700;font-size:13px;text-align:center;line-height:1.2}.qhead small{display:block;font-weight:400;font-size:11px;color:#c9d3e0}
+.qbody{margin-top:6px;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:8px 10px;height:calc(100% - 46px)}
+.qbody ul{list-style:none;margin:0;padding:0}.qbody li{display:flex;gap:6px;margin-bottom:5px;font-size:12.5px;line-height:1.35}.qbody li i{width:8px;height:8px;margin-top:5px;flex:none}.qbody li.story{color:var(--soft)}.qbody li b{font-weight:700}.qbody li a{text-decoration:none;color:light-dark(var(--ocean),var(--elec));font-weight:700}
+.more summary{font-size:12px;padding:2px 0;color:var(--soft);cursor:pointer}.more{border:0}
+.epics{display:grid;gap:6px}
+details{border:1px solid var(--rule);border-radius:7px;background:var(--bg)}
+summary{cursor:pointer;list-style:none;padding:7px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-weight:800;color:var(--elec);width:10px}details[open]>summary::before{content:"\2212"}
+.epic>summary{font-weight:600}.code{font-weight:800;color:light-dark(var(--ocean),var(--elec));min-width:4.4em}.en{flex:1 1 16em}.en small{display:block;font-weight:400;color:var(--soft);font-size:12.5px}
+.hz{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:1px 7px;border-radius:99px;border:1px solid}
+.h-Now{background:var(--elec);color:var(--mid);border-color:var(--elec)}.h-Next{background:var(--innov);color:#fff;border-color:var(--innov)}.h-Later{border-color:var(--steel);color:var(--soft)}.h-Coordinate{border-color:var(--green)}
+.cnt{font-size:12px;color:var(--soft);font-weight:400}.mini{display:flex;width:70px;height:8px;gap:1px;border-radius:3px;overflow:hidden}.mini i{display:block}
+.ebody{padding:2px 12px 12px;border-top:1px solid var(--rule)}.lead{margin-top:8px;font-size:14px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:6px 18px;margin:8px 0}.meta dt{font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--soft)}.meta dd{margin:0;font-size:13px}
+.notes{margin:6px 0;background:var(--panel)}.notes summary{font-size:13px;font-weight:600}.notes ul{margin:0;padding:0 14px 8px 28px;font-size:13px}.notes li{margin-bottom:4px}.notes>p{padding:0 10px;font-size:13px}
+.feat{margin-top:5px}.feat summary{font-size:13.5px;padding:5px 9px}.fid{font-weight:700;color:var(--soft);min-width:2.8em;font-size:12px}.ft{flex:1 1 18em}
+.pill{font-size:10.5px;font-weight:700;padding:1px 7px;border-radius:4px;white-space:nowrap}
+.rtag{font-size:10px;font-weight:700;text-transform:uppercase;border:1px solid var(--steel);padding:0 4px;margin-left:6px;color:var(--soft);white-space:nowrap}
+.fbody{padding:0 12px 10px 28px}.ev{font-size:13px;max-width:100ch}.none{font-size:13px;color:var(--soft)}
+.tw{overflow-x:auto}table.st{width:100%;border-collapse:collapse;font-size:12.5px;min-width:520px}.st th{text-align:left;color:var(--soft);font-weight:600;border-bottom:2px solid var(--rule);padding:4px 8px 4px 0}.st td{border-bottom:1px solid var(--rule);padding:5px 8px 5px 0;vertical-align:top}.st td small{display:block;color:var(--soft)}
+.stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-top:8px;border:1px solid var(--elec)}.stages div{padding:8px;font-size:12.5px;border-right:1px solid var(--elec)}.stages b{display:block}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}.lv{border-top:3px solid var(--elec);padding-top:6px;font-size:13px}.lv b{display:block;font-size:14px}
+.doms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:8px}.dom{border:1px solid var(--rule);border-top:3px solid var(--ocean);border-radius:7px;padding:8px 10px;background:var(--bg)}.dom h3{font-size:14px}.dom .q{font-size:12px;font-weight:600;color:var(--soft)}.dom ul{margin:0;padding-left:14px;font-size:12px}
+.steps{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}.steps li{display:grid;grid-template-columns:7em 1fr 1fr;gap:12px;border-bottom:1px solid #1d4370;padding-bottom:6px;font-size:13px}.steps .d{font-weight:700;color:var(--elec)}
+footer{font-size:12.5px}
+@media(max-width:1100px){.doms{grid-template-columns:repeat(2,minmax(0,1fr))}.qrow{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:820px){#nav{position:static;width:auto;inset:auto}main{margin-left:0}.read,.g3,.doms,.qrow{grid-template-columns:minmax(0,1fr)!important}.steps li{grid-template-columns:1fr}}
+</style></head><body>
+<nav id="nav"><div class="nt">Plan breakdown</div>
+ <input id="q" type="search" placeholder="Search" aria-label="Search">
+ <div class="hzb"><button data-f="all" aria-pressed="true">All</button><button data-f="Now" aria-pressed="false">Now</button><button data-f="Next" aria-pressed="false">Next</button><button data-f="Later" aria-pressed="false">Later</button><button data-f="Coordinate" aria-pressed="false">Coord.</button></div>
+ <div class="hzb"><button id="openall">Open shown</button><button id="closeall">Close all</button></div>
+ <a href="#top" class="n1">Overview</a><a href="#read" class="n1">How to read</a><a href="#timing" class="n1">Timing by quarter</a><a href="#outcomes" class="n1">Outcomes</a>
+ <a href="#theme-0" class="n1"><i style="background:#d9631e"></i>Platform</a><div class="chips"><a href="#PLT-1" data-open="PLT-1" data-h="Now" title="Onboarding lifecycle">PLT-1</a><a href="#PLT-2" data-open="PLT-2" data-h="Next" title="Shared network">PLT-2</a><a href="#PLT-3" data-open="PLT-3" data-h="Later" title="Self-service portal">PLT-3</a></div><a href="#theme-1" class="n1"><i style="background:#7b4fc9"></i>Security</a><div class="chips"><a href="#SEC-1" data-open="SEC-1" data-h="Now" title="Scan results in one place">SEC-1</a><a href="#SEC-2" data-open="SEC-2" data-h="Next" title="Run-time controls">SEC-2</a></div><a href="#theme-2" class="n1"><i style="background:#2e9c4a"></i>Efficiency</a><div class="chips"><a href="#EFF-1" data-open="EFF-1" data-h="Now" title="Alert noise">EFF-1</a><a href="#EFF-2" data-open="EFF-2" data-h="Next" title="Tenant lifecycle">EFF-2</a></div><a href="#theme-3" class="n1"><i style="background:#009DE2"></i>Data area</a><div class="chips"><a href="#DAT-1" data-open="DAT-1" data-h="Coordinate" title="Data platform roll-out">DAT-1</a></div>
+ <a href="#rollout" class="n1">Launch plan</a><a href="#risks" class="n1">Dependencies, risks, decisions</a></nav>
+<main>
+<section class="band night" id="top"><div class="wrap">
+ <p class="kicker">Example Platform · SAMPLE plan, invented data · repo main at local · sample data</p>
+ <h1>Every epic, feature and story in the Example Platform plan, explained.</h1>
+ <p class="soft">4 themes, 8 epics, 14 features and 12 drafted stories. Each theme opens with its outcomes by quarter. Open any epic for what it delivers, what "done for now" means, who owns it, and why each feature has its status.</p>
+ <div class="facts"><div class="fact"><b>4</b><span>themes</span></div><div class="fact"><b>8</b><span>epics</span></div><div class="fact"><b>14</b><span>features</span></div><div class="fact"><b>12</b><span>stories</span></div><div class="fact"><b>1</b><span>built</span></div></div>
+</div></section>
+
+<section class="band" id="read"><div class="wrap">
+ <p class="kicker">How to read this page</p>
+ <div class="read">
+  <div><b>Theme</b>A big outcome, such as Security.</div>
+  <div><b>Epic</b>A body of work with an owner, a horizon and a home repo. Example: PLT-1 Onboarding lifecycle.</div>
+  <div><b>Feature</b>One thing the epic delivers, with a status and its evidence. Example: PLT-1 F-01.</div>
+  <div><b>Story</b>A work item a team can pick up. Most are drafts, not yet in ADO.</div>
+ </div>
+ <p style="margin-top:10px"><b>Status:</b> Built is done and checked. Partly means ADO work is under way or part-closed. Not started means nothing found. Later is deferred. <b>Horizon:</b> Now is PI 27.1, Next is PI 27.2 to 27.3, Later is PI 27.4 on, Coordinate means another team sets the dates. <b>This is a demo with invented data. Every name, date and status is made up to show the layout.</b></p>
+ <div class="bar" role="img" aria-label="14 features by status"><div class="b1" style="flex:1"></div><div class="b2" style="flex:4">4 partly</div><div class="b3" style="flex:7">7 not started</div><div class="b4" style="flex:2"></div></div>
+ <div class="key"><span><i class="b1"></i>Built 1</span><span><i class="b2"></i>Partly 4</span><span><i class="b3"></i>Not started 7</span><span><i class="b4"></i>Later 2</span></div>
+</div></section>
+
+<section class="band tint" id="timing"><div class="wrap">
+ <p class="kicker">Timing</p>
+ <h2>What lands each quarter, all themes.</h2>
+ <p class="soft">Squares are colour-keyed to the themes in the left nav. Click an epic code to jump to it. The plan dates Next as PI 27.2 to 27.3 (Apr to Sep 2027), so Q2 and Q3 are one column. Quarters are not yet split inside it.</p>
+ <div class="qrow" style="grid-template-columns:repeat(5,minmax(0,1fr))"><div class="qcol"><div class="qhead">Q4 &#39;26<small>PI 26.4 · 16 Dec to 19 Jan</small></div><div class="qbody"><ul><li><i style="background:#d9631e"></i><span><b>Platform</b> <span class="soft">stories: <a href="#PLT-1" data-open="PLT-1">PLT-1</a> x1</span></span></li><li><i style="background:#7b4fc9"></i><span><b>Security</b> <span class="soft">stories: <a href="#SEC-1" data-open="SEC-1">SEC-1</a> x1</span></span></li><li><i style="background:#2e9c4a"></i><span><b>Efficiency</b> <span class="soft">stories: <a href="#EFF-1" data-open="EFF-1">EFF-1</a> x1</span></span></li></ul></div></div><div class="qcol"><div class="qhead">Q1 &#39;27<small>PI 27.1 · Now</small></div><div class="qbody"><ul><li><i style="background:#d9631e"></i><span><b>Platform</b> <a href="#PLT-1" data-open="PLT-1">PLT-1</a></span></li><li><i style="background:#7b4fc9"></i><span><b>Security</b> <a href="#SEC-1" data-open="SEC-1">SEC-1</a></span></li><li><i style="background:#2e9c4a"></i><span><b>Efficiency</b> <a href="#EFF-1" data-open="EFF-1">EFF-1</a></span></li></ul></div></div><div class="qcol"><div class="qhead">Q2 to Q3 &#39;27<small>PI 27.2 to 27.3 · Next</small></div><div class="qbody"><ul><li><i style="background:#d9631e"></i><span><b>Platform</b> <a href="#PLT-2" data-open="PLT-2">PLT-2</a></span></li><li><i style="background:#7b4fc9"></i><span><b>Security</b> <a href="#SEC-2" data-open="SEC-2">SEC-2</a></span></li><li><i style="background:#2e9c4a"></i><span><b>Efficiency</b> <a href="#EFF-2" data-open="EFF-2">EFF-2</a></span></li></ul></div></div><div class="qcol"><div class="qhead">Q4 &#39;27 on<small>PI 27.4 onward · Later</small></div><div class="qbody"><ul><li><i style="background:#d9631e"></i><span><b>Platform</b> <a href="#PLT-3" data-open="PLT-3">PLT-3</a></span></li></ul></div></div><div class="qcol"><div class="qhead">Coordinate<small>Data team sets the order</small></div><div class="qbody"><ul><li><i style="background:#009DE2"></i><span><b>Data area</b> <a href="#DAT-1" data-open="DAT-1">DAT-1</a></span></li></ul></div></div></div>
+</div></section>
+
+<section class="band" id="outcomes"><div class="wrap">
+ <p class="kicker">Outcomes</p>
+ <h2>What the plan is meant to change.</h2>
+ <div class="g3"><div class="lv"><b>New products join in days</b>A product team can join the platform without a custom project.<p class="soft" style="margin-top:6px"><b>Epics:</b> PLT-1, PLT-2<br><b>Measure:</b> Days from request to first deploy.<br><b>Date:</b> Q1 2027 (sample)<br><b>Owner:</b> Alex Rivera</p></div><div class="lv"><b>One standard for every product</b>Customers get the same security bar whichever product they use.<p class="soft" style="margin-top:6px"><b>Epics:</b> SEC-1, SEC-2<br><b>Measure:</b> Findings closed per product.<br><b>Date:</b> Date to set (sample)<br><b>Owner:</b> Jordan Lee</p></div><div class="lv"><b>Fewer repeat outages</b>Fewer repeat events and faster restore.<p class="soft" style="margin-top:6px"><b>Epics:</b> EFF-1, EFF-2<br><b>Measure:</b> Repeat alert codes, restore time as median and p90.<br><b>Date:</b> Date to set (sample)<br><b>Owner:</b> Taylor Brooks</p></div></div>
+ <h3 class="sh">Three maturity levels every product is tested against</h3>
+ <div class="g3"><div class="lv"><b>Level 1: Onboarded</b>The product deploys through the standard pipeline and its lifecycle checks pass.</div><div class="lv"><b>Level 2: Certified</b>Every domain check passes with stored evidence.</div><div class="lv"><b>Level 3: Multi-tenant, elastic</b>Two or more tenants run on shared infrastructure and scale-out tests pass.</div></div>
+ <h3 class="sh">Domains checked for every product</h3>
+ <div class="doms"><div class="dom"><h3>Identity</h3><p class="q">Who or what is acting, and can we prove it?</p><ul><li>Every user and service signs in through one identity provider</li><li>Admin rights are time-boxed</li></ul></div><div class="dom"><h3>Security</h3><p class="q">Is what we build safe, and is where it runs set up safely?</p><ul><li>Build: code and secrets scanning</li><li>Run: policies enforced and logged</li></ul></div><div class="dom"><h3>Reliability</h3><p class="q">Does it stay up, and do we know when it does not?</p><ul><li>One availability definition</li><li>Alerts tied to a runbook</li></ul></div><div class="dom"><h3>Cost</h3><p class="q">Do we know what each product costs to run?</p><ul><li>Cost reported per product</li><li>Commitments tracked</li></ul></div></div>
+</div></section>
+
+<section class="band " id="theme-0"><div class="wrap">
+  <p class="kicker" style="color:#d9631e">Theme 1 of 4 · 3 epics</p>
+  <h2>Platform</h2>
+  <p class="lede">Every product runs on one platform with the same lifecycle and checks.</p>
+  <p class="know"><b>We will know when:</b> Each product shows as onboarded, certified or elastic against one scorecard. <b>Owner:</b> Not named <b>ADO:</b> Sample ref P-1</p>
+  <details class="notes"><summary>Scope notes for this theme</summary><p>Shared platform pieces that every product uses. Sample text.</p></details>
+  
+  <h3 class="sh">Outcomes by quarter</h3>
+  <div class="qrow" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div class="qcol"><div class="qhead">Q4 &#39;26<small>PI 26.4 · 16 Dec to 19 Jan</small></div><div class="qbody"><ul><li class="story"><i style="background:#d9631e"></i><span><b>PLT-1 F-01</b> Publish the v1 lifecycle API contract</span></li></ul></div></div><div class="qcol"><div class="qhead">Q1 &#39;27<small>PI 27.1 · Now</small></div><div class="qbody"><ul><li class="epic"><i style="background:#d9631e"></i><span><b>PLT-1</b> The lifecycle API contract is published and Atlas uses it.</span></li></ul></div></div><div class="qcol"><div class="qhead">Q2 to Q3 &#39;27<small>PI 27.2 to 27.3 · Next</small></div><div class="qbody"><ul><li class="epic"><i style="background:#d9631e"></i><span><b>PLT-2</b> Each region has the same network layout, so a product moves between regions without redesign.</span></li></ul></div></div><div class="qcol"><div class="qhead">Q4 &#39;27 on<small>PI 27.4 onward · Later</small></div><div class="qbody"><ul><li class="epic"><i style="background:#d9631e"></i><span><b>PLT-3</b> A product team raises a request in one place and sees its status.</span></li></ul></div></div></div>
+  <h3 class="sh">Epics</h3>
+  <div class="epics"><details class="epic" id="PLT-1" data-h="Now"><summary><span class="code">PLT-1</span><span class="en">Onboarding lifecycle<small>One way for a product to join the platform</small></span><span class="hz h-Now">Now</span><span class="mini" title="0 built, 2 partly, 1 not started, 1 later"><i class="b2" style="flex:2"></i><i class="b3" style="flex:1"></i><i class="b4" style="flex:1"></i></span><span class="cnt">4 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> Every product joins the platform through the same API and the same checks. <b>Done for now:</b> The lifecycle API contract is published and Atlas uses it.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Now · PI 27.1</dd></div><div><dt>Owner</dt><dd>Alex Rivera</dd></div><div><dt>Status</dt><dd>In progress, 2 of 4 features started</dd></div><div><dt>Home repo</dt><dd>example-platform-api</dd></div><div><dt>ADO</dt><dd>Extends an existing ADO epic</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (2)</summary><ul><li>Sample note: this epic extends an existing work item rather than starting a new one.</li><li>Sample note: Atlas is the pilot product. Beacon follows in the next horizon.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b2">Partly</span><span class="ft">Lifecycle API contract is published</span><span class="cnt">2</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Draft contract reviewed by two teams (sample source, 1 Dec 2026).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Publish the v1 lifecycle API contract</td><td>Active</td><td>-</td><td>PI 26.4</td><td>Alex Rivera</td></tr><tr><td>Add contract tests to the pipeline</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.1</td><td>Sam Okafor</td></tr></tbody></table></div></div></details><details class="feat"><summary><span class="fid">F-02</span><span class="pill b3">Not started</span><span class="ft">Atlas onboards using the contract</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> No work item found (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Move Atlas deploys onto the standard pipeline</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.1</td><td>Sam Okafor</td></tr></tbody></table></div></div></details><details class="feat"><summary><span class="fid">F-03</span><span class="pill b2">Partly</span><span class="ft">Readiness checks run on every deploy</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Three of seven checks exist (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Add the four missing readiness checks</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.1</td><td>-</td></tr></tbody></table></div></div></details><details class="feat"><summary><span class="fid">F-04</span><span class="pill b4">Later</span><span class="ft">Product scorecard page</span><span class="cnt">0</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Deferred until two products are onboarded.</p><p class="none">No stories drafted yet.</p></div></details></div>
+  </div></details><details class="epic" id="PLT-2" data-h="Next"><summary><span class="code">PLT-2</span><span class="en">Shared network<small>Hub, firewall and DNS in every region</small></span><span class="hz h-Next">Next</span><span class="mini" title="0 built, 0 partly, 2 not started, 0 later"><i class="b3" style="flex:2"></i></span><span class="cnt">2 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> Each region has the same network layout, so a product moves between regions without redesign.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Next · PI 27.2 to 27.3</dd></div><div><dt>Owner</dt><dd>Priya Nair</dd></div><div><dt>Status</dt><dd>Not started</dd></div><div><dt>Home repo</dt><dd>example-network-iac</dd></div><div><dt>ADO</dt><dd>No ADO epic yet (proposed)</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (1)</summary><ul><li>Sample note: depends on PLT-1 F-01 for the product registration step.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b3">Not started</span><span class="ft">Hub and spoke layout per region</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Design not started (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Draft the hub and spoke design</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.2 to 27.3</td><td>Priya Nair</td></tr></tbody></table></div></div></details><details class="feat"><summary><span class="fid">F-02</span><span class="pill b3">Not started</span><span class="ft">Central DNS and firewall rules</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Waiting on F-01 (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Define the shared DNS zones</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.2 to 27.3</td><td>-</td></tr></tbody></table></div></div></details></div>
+  </div></details><details class="epic" id="PLT-3" data-h="Later"><summary><span class="code">PLT-3</span><span class="en">Self-service portal<small>Teams request what they need without a ticket</small></span><span class="hz h-Later">Later</span><span class="mini" title="0 built, 0 partly, 0 not started, 1 later"><i class="b4" style="flex:1"></i></span><span class="cnt">1 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> A product team raises a request in one place and sees its status.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Later · PI 27.4 onward</dd></div><div><dt>Owner</dt><dd>Not named</dd></div><div><dt>Status</dt><dd>Idea only</dd></div><div><dt>Home repo</dt><dd>example-portal</dd></div><div><dt>ADO</dt><dd>No ADO epic yet (proposed)</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (1)</summary><ul><li>Sample note: parked until the lifecycle API ships.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b4">Later</span><span class="ft">Request form and status page</span><span class="cnt">0</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Deferred (sample).</p><p class="none">No stories drafted yet.</p></div></details></div>
+  </div></details></div>
+  </div></section>
+<section class="band tint" id="theme-1"><div class="wrap">
+  <p class="kicker" style="color:#7b4fc9">Theme 2 of 4 · 2 epics</p>
+  <h2>Security</h2>
+  <p class="lede">Security is built in, enforced at deploy and watched while it runs.</p>
+  <p class="know"><b>We will know when:</b> Findings and results sit in one place for each product. <b>Owner:</b> Not named <b>ADO:</b> Sample ref S-1</p>
+  <details class="notes"><summary>Scope notes for this theme</summary><p>Controls defined once and reported centrally. Sample text.</p></details>
+  <div class="stages"><div><b>Design</b>Requirements set per domain</div><div><b>Build</b>Shared scans (SEC-1)</div><div><b>Deploy</b>Gates and signed images</div><div><b>Run</b>Run-time controls (SEC-2)</div><div><b>Evidence</b>Findings kept per product</div></div>
+  <h3 class="sh">Outcomes by quarter</h3>
+  <div class="qrow" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="qcol"><div class="qhead">Q4 &#39;26<small>PI 26.4 · 16 Dec to 19 Jan</small></div><div class="qbody"><ul><li class="story"><i style="background:#7b4fc9"></i><span><b>SEC-1 F-01</b> Connect scanner source B</span></li></ul></div></div><div class="qcol"><div class="qhead">Q1 &#39;27<small>PI 27.1 · Now</small></div><div class="qbody"><ul><li class="epic"><i style="background:#7b4fc9"></i><span><b>SEC-1</b> Two scanner sources feed the combined view.</span></li></ul></div></div><div class="qcol"><div class="qhead">Q2 to Q3 &#39;27<small>PI 27.2 to 27.3 · Next</small></div><div class="qbody"><ul><li class="epic"><i style="background:#7b4fc9"></i><span><b>SEC-2</b> The standards are enforced where products run, not only checked at build.</span></li></ul></div></div></div>
+  <h3 class="sh">Epics</h3>
+  <div class="epics"><details class="epic" id="SEC-1" data-h="Now"><summary><span class="code">SEC-1</span><span class="en">Scan results in one place<small>Every scanner feeds one view</small></span><span class="hz h-Now">Now</span><span class="mini" title="0 built, 1 partly, 1 not started, 0 later"><i class="b2" style="flex:1"></i><i class="b3" style="flex:1"></i></span><span class="cnt">2 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> Findings from every scanner appear in one list, per product, with age. <b>Done for now:</b> Two scanner sources feed the combined view.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Now · PI 27.1</dd></div><div><dt>Owner</dt><dd>Jordan Lee</dd></div><div><dt>Status</dt><dd>In progress</dd></div><div><dt>Home repo</dt><dd>example-security-hub</dd></div><div><dt>ADO</dt><dd>Takes on an existing ADO epic</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (1)</summary><ul><li>Sample note: adopts an existing work item that already has a draft design.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b2">Partly</span><span class="ft">Two scanner sources feed one view</span><span class="cnt">2</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Source A connected, source B in test (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Connect scanner source B</td><td>Active</td><td>-</td><td>PI 26.4</td><td>Jordan Lee</td></tr><tr><td>Show finding age per product</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.1</td><td>Jordan Lee</td></tr></tbody></table></div></div></details><details class="feat"><summary><span class="fid">F-02</span><span class="pill b3">Not started</span><span class="ft">Weekly findings report</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> None yet (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Send a weekly summary to product owners</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.1</td><td>-</td></tr></tbody></table></div></div></details></div>
+  </div></details><details class="epic" id="SEC-2" data-h="Next"><summary><span class="code">SEC-2</span><span class="en">Run-time controls<small>Controls enforced from the standards</small></span><span class="hz h-Next">Next</span><span class="mini" title="0 built, 0 partly, 1 not started, 0 later"><i class="b3" style="flex:1"></i></span><span class="cnt">1 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> The standards are enforced where products run, not only checked at build.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Next · PI 27.2 to 27.3</dd></div><div><dt>Owner</dt><dd>Jordan Lee</dd></div><div><dt>Status</dt><dd>Not started</dd></div><div><dt>Home repo</dt><dd>example-policy-as-code</dd></div><div><dt>ADO</dt><dd>No ADO epic yet (proposed)</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (1)</summary><ul><li>Sample note: needs SEC-1 data to decide which controls to enforce first.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b3">Not started</span><span class="ft">Baseline policies enforced in test</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> None yet (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Pick the first five policies to enforce</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.2 to 27.3</td><td>-</td></tr></tbody></table></div></div></details></div>
+  </div></details></div>
+  </div></section>
+<section class="band " id="theme-2"><div class="wrap">
+  <p class="kicker" style="color:#2e9c4a">Theme 3 of 4 · 2 epics</p>
+  <h2>Efficiency</h2>
+  <p class="lede">Running a customer environment takes less effort each quarter, and we can show it.</p>
+  <p class="know"><b>We will know when:</b> Engineer hours per tenant fall and repeat alerts fall. <b>Owner:</b> Not named <b>ADO:</b> Sample ref E-1</p>
+  <details class="notes"><summary>Scope notes for this theme</summary><p>The effort it takes to run a customer environment. Sample text.</p></details>
+  
+  <h3 class="sh">Outcomes by quarter</h3>
+  <div class="qrow" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="qcol"><div class="qhead">Q4 &#39;26<small>PI 26.4 · 16 Dec to 19 Jan</small></div><div class="qbody"><ul><li class="story"><i style="background:#2e9c4a"></i><span><b>EFF-1 F-02</b> Extend the repeat alert report to all products</span></li></ul></div></div><div class="qcol"><div class="qhead">Q1 &#39;27<small>PI 27.1 · Now</small></div><div class="qbody"><ul><li class="epic"><i style="background:#2e9c4a"></i><span><b>EFF-1</b> Outage and availability use one definition across products.</span></li></ul></div></div><div class="qcol"><div class="qhead">Q2 to Q3 &#39;27<small>PI 27.2 to 27.3 · Next</small></div><div class="qbody"><ul><li class="epic"><i style="background:#2e9c4a"></i><span><b>EFF-2</b> Setting up and retiring a customer environment takes fewer manual steps.</span></li></ul></div></div></div>
+  <h3 class="sh">Epics</h3>
+  <div class="epics"><details class="epic" id="EFF-1" data-h="Now"><summary><span class="code">EFF-1</span><span class="en">Alert noise<small>Fewer repeat alerts, same definition everywhere</small></span><span class="hz h-Now">Now</span><span class="mini" title="1 built, 1 partly, 0 not started, 0 later"><i class="b1" style="flex:1"></i><i class="b2" style="flex:1"></i></span><span class="cnt">2 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> Repeat alerts fall each quarter and outages are counted the same way across products. <b>Done for now:</b> Outage and availability use one definition across products.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Now · PI 27.1</dd></div><div><dt>Owner</dt><dd>Taylor Brooks</dd></div><div><dt>Status</dt><dd>In progress</dd></div><div><dt>Home repo</dt><dd>example-ops-reporting</dd></div><div><dt>ADO</dt><dd>Extends an existing ADO epic</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (1)</summary><ul><li>Sample note: customer-facing events and repeat alert codes are always counted apart.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b1">Built</span><span class="ft">One outage definition</span><span class="cnt">0</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Definition approved on 20 Nov 2026 (sample).</p><p class="none">No stories drafted yet.</p></div></details><details class="feat"><summary><span class="fid">F-02</span><span class="pill b2">Partly</span><span class="ft">Repeat alert report</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Report runs for one product (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>Extend the repeat alert report to all products</td><td>Draft (not in ADO)</td><td>-</td><td>PI 26.4</td><td>Taylor Brooks</td></tr></tbody></table></div></div></details></div>
+  </div></details><details class="epic" id="EFF-2" data-h="Next"><summary><span class="code">EFF-2</span><span class="en">Tenant lifecycle<small>From first setup to retirement</small></span><span class="hz h-Next">Next</span><span class="mini" title="0 built, 0 partly, 1 not started, 0 later"><i class="b3" style="flex:1"></i></span><span class="cnt">1 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> Setting up and retiring a customer environment takes fewer manual steps.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Next · PI 27.2 to 27.3</dd></div><div><dt>Owner</dt><dd>Taylor Brooks</dd></div><div><dt>Status</dt><dd>Not started</dd></div><div><dt>Home repo</dt><dd>example-tenant-tools</dd></div><div><dt>ADO</dt><dd>No ADO epic yet (proposed)</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (1)</summary><ul><li>Sample note: effort per tenant is the measure.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b3">Not started</span><span class="ft">Setup steps are scripted</span><span class="cnt">1</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> None yet (sample).</p><div class="tw"><table class="st"><thead><tr><th>Story</th><th>State</th><th>ADO</th><th>PI</th><th>Owner</th></tr></thead><tbody><tr><td>List every manual setup step</td><td>Draft (not in ADO)</td><td>-</td><td>PI 27.2 to 27.3</td><td>-</td></tr></tbody></table></div></div></details></div>
+  </div></details></div>
+  </div></section>
+<section class="band tint" id="theme-3"><div class="wrap">
+  <p class="kicker" style="color:#009DE2">Theme 4 of 4 · 1 epics</p>
+  <h2>Data area</h2>
+  <p class="lede">The data team platform work is visible beside the main plan.</p>
+  <p class="know"><b>We will know when:</b> Data epics show state from the data team backlog, not a copy. <b>Owner:</b> Data team <b>ADO:</b> Sample ref D-1</p>
+  <details class="notes"><summary>Scope notes for this theme</summary><p>Owned by the data team. This plan only coordinates. Sample text.</p></details>
+  
+  <h3 class="sh">Outcomes by quarter</h3>
+  <div class="qrow" style="grid-template-columns:repeat(1,minmax(0,1fr))"><div class="qcol"><div class="qhead">Coordinate<small>Data team sets the order</small></div><div class="qbody"><ul><li class="epic"><i style="background:#009DE2"></i><span><b>DAT-1</b> The data team platform work is visible beside this plan and follows the same standards.</span></li></ul></div></div></div>
+  <h3 class="sh">Epics</h3>
+  <div class="epics"><details class="epic" id="DAT-1" data-h="Coordinate"><summary><span class="code">DAT-1</span><span class="en">Data platform roll-out<small>Owned by the data team</small></span><span class="hz h-Coordinate">Coordinate</span><span class="mini" title="0 built, 0 partly, 1 not started, 0 later"><i class="b3" style="flex:1"></i></span><span class="cnt">1 feat.</span></summary>
+  <div class="ebody">
+   <p class="lead"><b>Delivers:</b> The data team platform work is visible beside this plan and follows the same standards.</p>
+   <dl class="meta"><div><dt>When</dt><dd>Coordinate · Data team order</dd></div><div><dt>Owner</dt><dd>Data team</dd></div><div><dt>Status</dt><dd>Coordinate only</dd></div><div><dt>Home repo</dt><dd>example-data-platform</dd></div><div><dt>ADO</dt><dd>Another team owns it; we track it</dd></div></dl>
+   <details class="notes"><summary>Background, rulings and sources (1)</summary><ul><li>Sample note: dates come from the data team backlog, not from this plan.</li></ul></details>
+   <div class="fl"><details class="feat"><summary><span class="fid">F-01</span><span class="pill b3">Not started</span><span class="ft">Data products follow platform standards</span><span class="cnt">0</span></summary><div class="fbody"><p class="ev"><b>Why this status:</b> Data team order (sample).</p><p class="none">No stories drafted yet.</p></div></details></div>
+  </div></details></div>
+  </div></section>
+
+<section class="band night" id="rollout"><div class="wrap">
+ <p class="kicker">Launch plan</p>
+ <h2>Six sample steps to the first launch.</h2>
+ <p class="soft">Invented dates for the demo.</p>
+ <ol class="steps"><li><span class="d">1 Mar</span><span>Contract frozen. Test environment ready.</span><span class="soft">Pilot team starts testing.</span></li><li><span class="d">8 Mar</span><span>Security review done.</span><span class="soft">Findings shared with the pilot team.</span></li><li><span class="d">15 Mar</span><span>Go or no-go.</span><span class="soft">Message goes out if go.</span></li><li><span class="d">22 Mar</span><span>Cutover.</span><span class="soft">Pilot team uses the live platform.</span></li><li><span class="d">29 Mar</span><span>Launch.</span><span class="soft">Open to all product teams.</span></li><li><span class="d">To mid Apr</span><span>Old and new run side by side.</span><span class="soft">Weekly check on lost requests.</span></li></ol>
+</div></section>
+
+<section class="band" id="risks"><div class="wrap">
+ <p class="kicker">What could go wrong, and what is open</p>
+ <h2>Dependencies, risks and decisions.</h2>
+ <details class="notes" open><summary>Dependencies (3)</summary><div class="tw"><table class="st"><thead><tr><th>This needs</th><th>This first</th><th>Why it matters</th></tr></thead><tbody><tr><td>PLT-2 hub layout</td><td>PLT-1 F-01 lifecycle contract</td><td>Critical path</td></tr><tr><td>SEC-2 policies</td><td>SEC-1 findings data</td><td>Needed to pick the first policies</td></tr><tr><td>EFF-2 setup scripts</td><td>PLT-1 F-03 readiness checks</td><td>Reuses the same checks</td></tr></tbody></table></div></details>
+ <details class="notes"><summary>Risks (2)</summary><div class="tw"><table class="st"><thead><tr><th>Risk</th><th>Cause</th><th>What we do about it</th></tr></thead><tbody><tr><td>The lifecycle API slips and blocks the network epic.</td><td>PLT-2 depends on it.</td><td>Review the contract weekly and keep the network design work independent.</td></tr><tr><td>Scanner source B is late.</td><td>Vendor access not yet granted.</td><td>Ship the combined view with source A first.</td></tr></tbody></table></div></details>
+ <details class="notes"><summary>Decision log (2)</summary><div class="tw"><table class="st"><thead><tr><th>Question</th><th>Detail</th><th>Who decides</th></tr></thead><tbody><tr><td>Which product onboards second?</td><td>Open. Beacon or Cobalt. Beacon has the simpler deploy.</td><td>Alex</td></tr><tr><td>Where does the scorecard live?</td><td>Decided. In the portal, once PLT-3 ships.</td><td>Decided</td></tr></tbody></table></div></details>
+ <details class="notes"><summary>Cost direction by theme</summary><div class="tw"><table class="st"><thead><tr><th>Theme</th><th>Direction</th><th>Why</th></tr></thead><tbody><tr><td>Platform</td><td>Up at first, then down</td><td>Shared platform replaces per-product build.</td></tr><tr><td>Security</td><td>Up, within a limit</td><td>Monitoring adds cost.</td></tr><tr><td>Efficiency</td><td>Down</td><td>Fewer repeat alerts.</td></tr></tbody></table></div></details>
+ <footer class="soft" style="margin-top:14px">Demo page built from invented sample data in plan/epics, plan/plan.json, plan/themes.json and plan/domains.json. Nothing here is real.</footer>
+</div></section>
+</main>
+<script>
+const $=(s,r=document)=>[...r.querySelectorAll(s)];
+let hz='all';
+function apply(){const q=document.getElementById('q').value.trim().toLowerCase();
+ $('.epic').forEach(e=>{const ok=(hz==='all'||e.dataset.h===hz)&&(!q||e.textContent.toLowerCase().includes(q));e.hidden=!ok;if(q&&ok)e.open=true;
+  $('.chips a[data-open="'+e.id+'"]').forEach(c=>c.style.display=ok?'':'none');});
+ $('section[id^=theme-]').forEach(s=>{const es=$('.epic',s);s.hidden=es.length>0&&es.every(e=>e.hidden);});}
+$('[data-f]').forEach(b=>b.onclick=()=>{hz=b.dataset.f;$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
+document.getElementById('q').oninput=apply;
+document.getElementById('openall').onclick=()=>$('.epic:not([hidden])').forEach(e=>e.open=true);
+document.getElementById('closeall').onclick=()=>$('details').forEach(e=>e.open=false);
+$('[data-open]').forEach(a=>a.addEventListener('click',()=>{const e=document.getElementById(a.dataset.open);if(e){e.hidden=false;e.open=true;const s=e.closest('section');if(s)s.hidden=false}}));
+if(location.hash){const e=document.querySelector(location.hash);if(e&&e.tagName==='DETAILS')e.open=true}
+const links=$('#nav a.n1');const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+x.target.id))}})},{rootMargin:'-10% 0px -80% 0px'});
+secs.forEach(s=>s&&io.observe(s));
+</script></body></html>

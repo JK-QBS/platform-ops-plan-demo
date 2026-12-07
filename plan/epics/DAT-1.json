@@ -1,0 +1,28 @@
+{
+ "code": "DAT-1",
+ "theme": "Data area",
+ "horizon": "Coordinate",
+ "name": "Data platform roll-out",
+ "sub": "Owned by the data team",
+ "outcome": "The data team platform work is visible beside this plan and follows the same standards.",
+ "owner": "Data team",
+ "status": "Coordinate only",
+ "home": "example-data-platform",
+ "v": "coord",
+ "notes": [
+  "Sample note: dates come from the data team backlog, not from this plan."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "Data products follow platform standards",
+   "status": "Not started",
+   "evidence": "Data team order (sample).",
+   "stories": []
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "Data team order",
+  "Done for Now (V5)": null
+ }
+}

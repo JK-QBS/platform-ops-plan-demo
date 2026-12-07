@@ -1,0 +1,36 @@
+{
+ "domains": [
+  {
+   "name": "Identity",
+   "q": "Who or what is acting, and can we prove it?",
+   "b": [
+    "Every user and service signs in through one identity provider",
+    "Admin rights are time-boxed"
+   ]
+  },
+  {
+   "name": "Security",
+   "q": "Is what we build safe, and is where it runs set up safely?",
+   "b": [
+    "Build: code and secrets scanning",
+    "Run: policies enforced and logged"
+   ]
+  },
+  {
+   "name": "Reliability",
+   "q": "Does it stay up, and do we know when it does not?",
+   "b": [
+    "One availability definition",
+    "Alerts tied to a runbook"
+   ]
+  },
+  {
+   "name": "Cost",
+   "q": "Do we know what each product costs to run?",
+   "b": [
+    "Cost reported per product",
+    "Commitments tracked"
+   ]
+  }
+ ]
+}

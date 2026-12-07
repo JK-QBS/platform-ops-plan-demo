@@ -1,0 +1,55 @@
+{
+ "code": "PLT-2",
+ "theme": "Platform",
+ "horizon": "Next",
+ "name": "Shared network",
+ "sub": "Hub, firewall and DNS in every region",
+ "outcome": "Each region has the same network layout, so a product moves between regions without redesign.",
+ "owner": "Priya Nair",
+ "status": "Not started",
+ "home": "example-network-iac",
+ "v": "new",
+ "notes": [
+  "Sample note: depends on PLT-1 F-01 for the product registration step."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "Hub and spoke layout per region",
+   "status": "Not started",
+   "evidence": "Design not started (sample).",
+   "stories": [
+    {
+     "Story": "Draft the hub and spoke design",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.2 to 27.3",
+     "Owner": "Priya Nair",
+     "Drafter flags": null
+    }
+   ]
+  },
+  {
+   "id": "F-02",
+   "title": "Central DNS and firewall rules",
+   "status": "Not started",
+   "evidence": "Waiting on F-01 (sample).",
+   "stories": [
+    {
+     "Story": "Define the shared DNS zones",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.2 to 27.3",
+     "Owner": null,
+     "Drafter flags": null
+    }
+   ]
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "PI 27.2 to 27.3",
+  "Done for Now (V5)": null
+ }
+}

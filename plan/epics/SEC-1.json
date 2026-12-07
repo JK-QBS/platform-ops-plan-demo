@@ -1,0 +1,64 @@
+{
+ "code": "SEC-1",
+ "theme": "Security",
+ "horizon": "Now",
+ "name": "Scan results in one place",
+ "sub": "Every scanner feeds one view",
+ "outcome": "Findings from every scanner appear in one list, per product, with age.",
+ "owner": "Jordan Lee",
+ "status": "In progress",
+ "home": "example-security-hub",
+ "v": "adopt",
+ "notes": [
+  "Sample note: adopts an existing work item that already has a draft design."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "Two scanner sources feed one view",
+   "status": "Partly",
+   "evidence": "Source A connected, source B in test (sample).",
+   "stories": [
+    {
+     "Story": "Connect scanner source B",
+     "Level": "Story",
+     "Story state": "Active",
+     "ADO id": null,
+     "Quarter / PI": "PI 26.4",
+     "Owner": "Jordan Lee",
+     "Drafter flags": null
+    },
+    {
+     "Story": "Show finding age per product",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.1",
+     "Owner": "Jordan Lee",
+     "Drafter flags": null
+    }
+   ]
+  },
+  {
+   "id": "F-02",
+   "title": "Weekly findings report",
+   "status": "Not started",
+   "evidence": "None yet (sample).",
+   "stories": [
+    {
+     "Story": "Send a weekly summary to product owners",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.1",
+     "Owner": null,
+     "Drafter flags": null
+    }
+   ]
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "PI 27.1",
+  "Done for Now (V5)": "Two scanner sources feed the combined view, and ageing is reported per product."
+ }
+}

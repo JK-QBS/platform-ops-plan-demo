@@ -1,0 +1,89 @@
+{
+ "code": "PLT-1",
+ "theme": "Platform",
+ "horizon": "Now",
+ "name": "Onboarding lifecycle",
+ "sub": "One way for a product to join the platform",
+ "outcome": "Every product joins the platform through the same API and the same checks.",
+ "owner": "Alex Rivera",
+ "status": "In progress, 2 of 4 features started",
+ "home": "example-platform-api",
+ "v": "extend",
+ "notes": [
+  "Sample note: this epic extends an existing work item rather than starting a new one.",
+  "Sample note: Atlas is the pilot product. Beacon follows in the next horizon."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "Lifecycle API contract is published",
+   "status": "Partly",
+   "evidence": "Draft contract reviewed by two teams (sample source, 1 Dec 2026).",
+   "stories": [
+    {
+     "Story": "Publish the v1 lifecycle API contract",
+     "Level": "Story",
+     "Story state": "Active",
+     "ADO id": null,
+     "Quarter / PI": "PI 26.4",
+     "Owner": "Alex Rivera",
+     "Drafter flags": null
+    },
+    {
+     "Story": "Add contract tests to the pipeline",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.1",
+     "Owner": "Sam Okafor",
+     "Drafter flags": null
+    }
+   ]
+  },
+  {
+   "id": "F-02",
+   "title": "Atlas onboards using the contract",
+   "status": "Not started",
+   "evidence": "No work item found (sample).",
+   "stories": [
+    {
+     "Story": "Move Atlas deploys onto the standard pipeline",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.1",
+     "Owner": "Sam Okafor",
+     "Drafter flags": null
+    }
+   ]
+  },
+  {
+   "id": "F-03",
+   "title": "Readiness checks run on every deploy",
+   "status": "Partly",
+   "evidence": "Three of seven checks exist (sample).",
+   "stories": [
+    {
+     "Story": "Add the four missing readiness checks",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.1",
+     "Owner": null,
+     "Drafter flags": null
+    }
+   ]
+  },
+  {
+   "id": "F-04",
+   "title": "Product scorecard page",
+   "status": "Later",
+   "evidence": "Deferred until two products are onboarded.",
+   "stories": []
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "PI 27.1",
+  "Done for Now (V5)": "The lifecycle API contract is published and the Atlas product uses it."
+ }
+}

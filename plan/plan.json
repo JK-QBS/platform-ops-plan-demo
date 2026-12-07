@@ -1,0 +1,198 @@
+{
+ "meta": {
+  "title": "Example Platform plan: full breakdown",
+  "kicker": "Example Platform · SAMPLE plan, invented data",
+  "h1": "Every epic, feature and story in the Example Platform plan, explained.",
+  "caveat": "This is a demo with invented data. Every name, date and status is made up to show the layout.",
+  "footer": "Demo page built from invented sample data in plan/epics, plan/plan.json, plan/themes.json and plan/domains.json. Nothing here is real.",
+  "asOf": "sample data"
+ },
+ "outcomes": [
+  {
+   "t": "New products join in days",
+   "epics": "PLT-1, PLT-2",
+   "effect": "A product team can join the platform without a custom project.",
+   "measure": "Days from request to first deploy.",
+   "date": "Q1 2027 (sample)",
+   "owner": "Alex Rivera"
+  },
+  {
+   "t": "One standard for every product",
+   "epics": "SEC-1, SEC-2",
+   "effect": "Customers get the same security bar whichever product they use.",
+   "measure": "Findings closed per product.",
+   "date": "Date to set (sample)",
+   "owner": "Jordan Lee"
+  },
+  {
+   "t": "Fewer repeat outages",
+   "epics": "EFF-1, EFF-2",
+   "effect": "Fewer repeat events and faster restore.",
+   "measure": "Repeat alert codes, restore time as median and p90.",
+   "date": "Date to set (sample)",
+   "owner": "Taylor Brooks"
+  }
+ ],
+ "deps": [
+  [
+   "PLT-2 hub layout",
+   "PLT-1 F-01 lifecycle contract",
+   "Critical path"
+  ],
+  [
+   "SEC-2 policies",
+   "SEC-1 findings data",
+   "Needed to pick the first policies"
+  ],
+  [
+   "EFF-2 setup scripts",
+   "PLT-1 F-03 readiness checks",
+   "Reuses the same checks"
+  ]
+ ],
+ "proof": [
+  [
+   "Level 1",
+   "Onboarded",
+   "The product deploys through the standard pipeline and its lifecycle checks pass."
+  ],
+  [
+   "Level 2",
+   "Certified",
+   "Every domain check passes with stored evidence."
+  ],
+  [
+   "Level 3",
+   "Multi-tenant, elastic",
+   "Two or more tenants run on shared infrastructure and scale-out tests pass."
+  ]
+ ],
+ "decisions": [
+  [
+   "Which product onboards second?",
+   "Open. Beacon or Cobalt. Beacon has the simpler deploy.",
+   "Alex"
+  ],
+  [
+   "Where does the scorecard live?",
+   "Decided. In the portal, once PLT-3 ships.",
+   "Decided"
+  ]
+ ],
+ "risks": [
+  [
+   "The lifecycle API slips and blocks the network epic.",
+   "PLT-2 depends on it.",
+   "Review the contract weekly and keep the network design work independent."
+  ],
+  [
+   "Scanner source B is late.",
+   "Vendor access not yet granted.",
+   "Ship the combined view with source A first."
+  ]
+ ],
+ "rounds": [],
+ "pi": [
+  [
+   "Now",
+   "PI 27.1",
+   "20 Jan to 20 Apr 2027. PI 26.4 is a short PI before it."
+  ],
+  [
+   "Next",
+   "PI 27.2 to 27.3",
+   "Apr to Sep 2027"
+  ],
+  [
+   "Later",
+   "PI 27.4 onward",
+   "Oct 2027 onward"
+  ],
+  [
+   "Coordinate",
+   "Data team order",
+   "Their backlog sets the dates"
+  ]
+ ],
+ "cost": [
+  [
+   "Platform",
+   "Up at first, then down",
+   "Shared platform replaces per-product build."
+  ],
+  [
+   "Security",
+   "Up, within a limit",
+   "Monitoring adds cost."
+  ],
+  [
+   "Efficiency",
+   "Down",
+   "Fewer repeat alerts."
+  ]
+ ],
+ "done": {
+  "PLT-1": "The lifecycle API contract is published and Atlas uses it.",
+  "SEC-1": "Two scanner sources feed the combined view.",
+  "EFF-1": "Outage and availability use one definition across products."
+ },
+ "horizonOrder": {
+  "Now": [
+   "PLT-1",
+   "SEC-1",
+   "EFF-1"
+  ],
+  "Next": [
+   "PLT-2",
+   "SEC-2",
+   "EFF-2"
+  ],
+  "Later": [
+   "PLT-3"
+  ],
+  "Coordinate": [
+   "DAT-1"
+  ]
+ },
+ "actions": [],
+ "rollout": {
+  "kicker": "Launch plan",
+  "title": "Six sample steps to the first launch.",
+  "source": "Invented dates for the demo.",
+  "steps": [
+   [
+    "1 Mar",
+    "Contract frozen. Test environment ready.",
+    "Pilot team starts testing."
+   ],
+   [
+    "8 Mar",
+    "Security review done.",
+    "Findings shared with the pilot team."
+   ],
+   [
+    "15 Mar",
+    "Go or no-go.",
+    "Message goes out if go."
+   ],
+   [
+    "22 Mar",
+    "Cutover.",
+    "Pilot team uses the live platform."
+   ],
+   [
+    "29 Mar",
+    "Launch.",
+    "Open to all product teams."
+   ],
+   [
+    "To mid Apr",
+    "Old and new run side by side.",
+    "Weekly check on lost requests."
+   ]
+  ]
+ },
+ "requestTypes": {
+  "families": []
+ }
+}

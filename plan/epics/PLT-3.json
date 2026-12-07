@@ -1,0 +1,28 @@
+{
+ "code": "PLT-3",
+ "theme": "Platform",
+ "horizon": "Later",
+ "name": "Self-service portal",
+ "sub": "Teams request what they need without a ticket",
+ "outcome": "A product team raises a request in one place and sees its status.",
+ "owner": "Not named",
+ "status": "Idea only",
+ "home": "example-portal",
+ "v": "new",
+ "notes": [
+  "Sample note: parked until the lifecycle API ships."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "Request form and status page",
+   "status": "Later",
+   "evidence": "Deferred (sample).",
+   "stories": []
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "PI 27.4 onward",
+  "Done for Now (V5)": null
+ }
+}

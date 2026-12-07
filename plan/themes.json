@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Platform",
+  "id": "Sample ref P-1",
+  "gloss": "Shared platform pieces that every product uses. Sample text.",
+  "outcome": "Every product runs on one platform with the same lifecycle and checks.",
+  "know": "Each product shows as onboarded, certified or elastic against one scorecard.",
+  "owner": "Not named",
+  "epics": [
+   "PLT-1",
+   "PLT-2",
+   "PLT-3"
+  ]
+ },
+ {
+  "name": "Security",
+  "id": "Sample ref S-1",
+  "gloss": "Controls defined once and reported centrally. Sample text.",
+  "outcome": "Security is built in, enforced at deploy and watched while it runs.",
+  "know": "Findings and results sit in one place for each product.",
+  "owner": "Not named",
+  "strip": [
+   [
+    "Design",
+    "Requirements set per domain"
+   ],
+   [
+    "Build",
+    "Shared scans (SEC-1)"
+   ],
+   [
+    "Deploy",
+    "Gates and signed images"
+   ],
+   [
+    "Run",
+    "Run-time controls (SEC-2)"
+   ],
+   [
+    "Evidence",
+    "Findings kept per product"
+   ]
+  ],
+  "epics": [
+   "SEC-1",
+   "SEC-2"
+  ]
+ },
+ {
+  "name": "Efficiency",
+  "id": "Sample ref E-1",
+  "gloss": "The effort it takes to run a customer environment. Sample text.",
+  "outcome": "Running a customer environment takes less effort each quarter, and we can show it.",
+  "know": "Engineer hours per tenant fall and repeat alerts fall.",
+  "owner": "Not named",
+  "epics": [
+   "EFF-1",
+   "EFF-2"
+  ]
+ },
+ {
+  "name": "Data area",
+  "id": "Sample ref D-1",
+  "gloss": "Owned by the data team. This plan only coordinates. Sample text.",
+  "outcome": "The data team platform work is visible beside the main plan.",
+  "know": "Data epics show state from the data team backlog, not a copy.",
+  "owner": "Data team",
+  "epics": [
+   "DAT-1"
+  ]
+ }
+]

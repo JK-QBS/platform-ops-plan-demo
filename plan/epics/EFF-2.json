@@ -1,0 +1,38 @@
+{
+ "code": "EFF-2",
+ "theme": "Efficiency",
+ "horizon": "Next",
+ "name": "Tenant lifecycle",
+ "sub": "From first setup to retirement",
+ "outcome": "Setting up and retiring a customer environment takes fewer manual steps.",
+ "owner": "Taylor Brooks",
+ "status": "Not started",
+ "home": "example-tenant-tools",
+ "v": "new",
+ "notes": [
+  "Sample note: effort per tenant is the measure."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "Setup steps are scripted",
+   "status": "Not started",
+   "evidence": "None yet (sample).",
+   "stories": [
+    {
+     "Story": "List every manual setup step",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.2 to 27.3",
+     "Owner": null,
+     "Drafter flags": null
+    }
+   ]
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "PI 27.2 to 27.3",
+  "Done for Now (V5)": null
+ }
+}

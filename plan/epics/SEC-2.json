@@ -1,0 +1,38 @@
+{
+ "code": "SEC-2",
+ "theme": "Security",
+ "horizon": "Next",
+ "name": "Run-time controls",
+ "sub": "Controls enforced from the standards",
+ "outcome": "The standards are enforced where products run, not only checked at build.",
+ "owner": "Jordan Lee",
+ "status": "Not started",
+ "home": "example-policy-as-code",
+ "v": "new",
+ "notes": [
+  "Sample note: needs SEC-1 data to decide which controls to enforce first."
+ ],
+ "features": [
+  {
+   "id": "F-01",
+   "title": "Baseline policies enforced in test",
+   "status": "Not started",
+   "evidence": "None yet (sample).",
+   "stories": [
+    {
+     "Story": "Pick the first five policies to enforce",
+     "Level": "Story",
+     "Story state": "Draft (not in ADO)",
+     "ADO id": null,
+     "Quarter / PI": "PI 27.2 to 27.3",
+     "Owner": null,
+     "Drafter flags": null
+    }
+   ]
+  }
+ ],
+ "workbook": {
+  "PI (V5, proposed)": "PI 27.2 to 27.3",
+  "Done for Now (V5)": null
+ }
+}
